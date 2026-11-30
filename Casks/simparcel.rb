@@ -1,6 +1,6 @@
 cask "simparcel" do
-  version "1.0.4"
-  sha256 "afa4711354f2c31466da33457d76fc45486a89aecdf6e4793eff942cc9c00415"
+  version "1.0.5"
+  sha256 "cecd00c04610875c51838f25265969ec957b651942019871bf09c73bd0aa21c1"
 
   url "https://github.com/vadimkatenin/SimParcel/releases/download/v#{version}/SimParcel-#{version}.zip"
   name "SimParcel"
